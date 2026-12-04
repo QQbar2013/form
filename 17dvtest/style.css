@@ -250,13 +250,18 @@ input[type="submit"]:hover {
     }
     /* 桌機維持原本左右排列順序 */
     .f-duoduo     { order: 1; }
-    .f-apple      { order: 2; }
+    .f-strawberry { order: 2; }
     .f-grape      { order: 3; }
-    .f-pineapple  { order: 4; }
+    .f-peach      { order: 4; }
     .f-lychee     { order: 5; }
-    .f-orange     { order: 6; }
+    .f-mango      { order: 6; }
     .f-passion    { order: 7; }
-    .f-peach      { order: 8; }
-    .f-strawberry { order: 9; }
-    .f-mango      { order: 10; }
+}
+
+
+/* 🔸 暫時隱藏的口味：蘋果、鳳梨、柳橙 */
+.f-apple,
+.f-pineapple,
+.f-orange {
+    display: none !important;
 }
